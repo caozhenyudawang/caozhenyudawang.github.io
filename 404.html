@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>页面没有找到｜Cao's Blog</title>
+  <meta name="description" content="页面没有找到。">
+  <meta name="theme-color" content="#f3f7fd">
+  <link rel="icon" href="assets/images/avatar.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('caozhenyu-theme');
+        if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    }());
+  </script>
+</head>
+<body data-page="404">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div id="site-topbar"></div>
+  <div id="site-rail"></div>
+
+  <main id="main">
+    <div class="page-wrap container">
+      <div class="empty-state">
+        <h1 class="empty-title">这一页没有找到</h1>
+        <p class="empty-text">链接可能改动过，或者这是一个还没有写下的页面。</p>
+        <a class="btn btn-primary" href="index.html">回到首页</a>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="site-overlays"></div>
+
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

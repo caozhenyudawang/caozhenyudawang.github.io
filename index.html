@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cao's Blog｜记录 · 热爱 · 相遇</title>
+  <meta name="description" content="曹振宇的个人博客，记录生活、游戏、锻炼，以及泰安漫展的照片。">
+  <meta name="theme-color" content="#f3f7fd">
+  <meta property="og:title" content="Cao's Blog｜记录 · 热爱 · 相遇">
+  <meta property="og:description" content="记录，热爱与相遇。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://caozhenyu.site/">
+  <meta property="og:image" content="https://caozhenyu.site/assets/images/hero/hero-1.jpg">
+  <link rel="icon" href="assets/images/avatar.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('caozhenyu-theme');
+        if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    }());
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div id="site-topbar"></div>
+  <div id="site-rail"></div>
+
+  <main id="main">
+    <div id="homeHero"></div>
+    <div class="home-grid container" id="homeContent">
+      <aside class="col-left" id="homeLeft" aria-label="个人资料和频道"></aside>
+      <section class="col-main" id="homeMain" aria-label="最近更新"></section>
+      <aside class="col-right" id="homeRight" aria-label="相册与年度回顾"></aside>
+    </div>
+    <noscript>
+      <p class="noscript-note container">这个页面用 JavaScript 显示内容，请开启后刷新。</p>
+    </noscript>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="site-overlays"></div>
+
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

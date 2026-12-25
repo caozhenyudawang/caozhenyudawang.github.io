@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于我｜Cao's Blog</title>
+  <meta name="description" content="关于曹振宇，以及这个个人网站。">
+  <meta name="theme-color" content="#f3f7fd">
+  <link rel="icon" href="assets/images/avatar.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('caozhenyu-theme');
+        if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    }());
+  </script>
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div id="site-topbar"></div>
+  <div id="site-rail"></div>
+
+  <main id="main">
+    <div class="page-wrap container" id="aboutWrap"></div>
+    <noscript>
+      <p class="noscript-note container">这个页面用 JavaScript 显示内容，请开启后刷新。</p>
+    </noscript>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="site-overlays"></div>
+
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
