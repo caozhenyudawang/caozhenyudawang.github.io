@@ -548,6 +548,11 @@
       return `<a href="gallery.html" aria-label="${esc(item.title)}"><img src="${esc(item.thumb)}" alt="${esc(item.alt)}" loading="lazy"></a>`;
     }).join('');
 
+    const postYears = [...new Set(posts.map(function (post) { return post.year; }).filter(Boolean))].sort(function (a, b) { return a - b; });
+    const albumYearRange = postYears.length > 1
+      ? postYears[0] + '–' + postYears[postYears.length - 1]
+      : String(postYears[0] || '');
+
     const yearBannerImage = (heroSlides[1] || heroSlides[0] || {}).src || '';
     const maxMonth = Math.max.apply(null, (yearData.monthly || []).map(function (item) { return item.count; }).concat([1]));
     const bars = (yearData.monthly || []).map(function (item) {
@@ -560,14 +565,14 @@
         <div class="card-head">
           <div>
             <span class="eyebrow">ALBUM</span>
-            <h2>漫展相册</h2>
+            <h2>照片相册</h2>
           </div>
           <a class="text-link" href="gallery.html">进入相册 →</a>
         </div>
         <div class="album-mosaic">${albumImages || '<p class="empty-text">还没有照片。</p>'}</div>
         <div class="album-meta">
           <span>${gallery.length} 张照片 · ${posts.length} 篇记录</span>
-          <span>泰安 · 2025</span>
+          <span>${esc(albumYearRange)}</span>
         </div>
       </article>
       <article class="card year-card">
@@ -773,7 +778,7 @@
       <header class="page-head">
         <p class="page-kicker">GALLERY</p>
         <h1 class="page-title">相册</h1>
-        <p class="page-desc">泰安漫展留下的照片，来自 ${postsWithImages.length} 篇记录。</p>
+        <p class="page-desc">记录里留下的照片，来自 ${postsWithImages.length} 篇记录。</p>
       </header>
       ${postsWithImages.map(function (post) {
         return `
@@ -843,7 +848,7 @@
         <section class="card about-card">
           <h2>关于我</h2>
           <p>${esc(profile.bio)}</p>
-          <p>这里是 Cao's Blog。记录生活、游戏与锻炼，也把漫展上遇到的人和喜欢的角色留在这里。</p>
+          <p>这里是 Cao's Blog。记录生活、游戏与锻炼，也把走过的路和遇见的人留在这里。</p>
           <div class="about-actions">
             <a class="btn btn-primary" href="articles.html">看文章</a>
             <a class="btn" href="gallery.html">看相册</a>
